@@ -1,0 +1,17 @@
+{
+    "short_name":"BIENV",
+    "name": "BIENV - Super",
+    "icons":[
+        {
+            "src":"img/logobienvenido2.jpg",
+            "sizes":"72x72",
+            "type":"image/jpg"
+        }
+    ],
+    "start_url":"/index.html",
+    "display":"standalone",
+    "background_color":"#F5F5F8",
+    "theme_color":"F5F5F8",
+    "orientation":"portraid",
+    "categories":["shopping","business"]
+}

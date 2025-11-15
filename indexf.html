@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FERRETERIA BIENVENIDO</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <style>
+        /*--- Estilos para el mensaje flotante ---*/
+        .mensaje-flotante {
+            position: fixed;
+            right: 10px;
+            bottom: 10px;
+            background-color: #b6fcb6;
+            color: #000;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+            font-weight: bold;
+            z-index: 9999;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+            animation: subir 3s ease-in-out infinite;
+        }
+
+        @keyframes subir {
+            0% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+
+            50% {
+                transform: translateY(-20px);
+                opacity: 0.8;
+            }
+
+            100% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        /*--- Estilos para el texto de bienvenida ---*/
+        .bienvenida {
+            animation: parpadeo 1.5s infinite;
+            color: #050505;
+            font-weight: bold;
+            text-align: center;
+            margin-top: 30px;
+            font-size: 28px;
+        }
+
+        @keyframes parpadeo {
+            0% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.5;
+            }
+
+            100% {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+   
+</body>
+
+</html>
+
+
+<div class="container">
+    <header>
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/Bienvenidos.png" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/logobienvenido.jpg" class="d-block w-100" alt="...">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <nav class="navbar navbar-light navbar-expand-lg" style="background-color: #0dad1f;">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">FERRETERIA BIENVENIDO🛠️</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                         <li class="nav-item">
+                            <a href="index.html" class="nav-link" aria-current="page">Inicio</a>
+                         </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Productos
+
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Herramientas</a></li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                    </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="row mt-3">
+        <aside class="col md-3">
+            <div class="list-group">
+                <a href="indexs.html" class="list-group-item " aria-current="true">
+                    Supermercado Bienvenido 🛒
+
+                </a>
+                <a href="indexc.html" class="list-group-item list-group-item-action">Comercial Bienvenido🏡 </a>
+                <a href="indexf.html" class="list-group-item list-group-item-action">Ferreteria Bienvenido🛠️</a>
+            </div>
+        </aside>
+        <section class="col-md-9">
+            <article>
+                <hr>
+                <div id="bienvenido">
+                    <h1> Ferreteria Bienvenido🛠️</h1>
+
+                    </a>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illo illum nesciunt non magnam,
+                        excepturi consectetur facilis voluptatibus eaque quis quod natus, omnis eos temporibus? Et minus
+                        hic nam illo libero?
+                    </p>
+                </div>
+                <hr>
+                <div id="horarios">
+                    <h1>Horarios🕖 </h1>
+                    </a>
+                    <p>
+                    </p>
+                    <div class="container">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <div class="item-horarios">
+                                        <h4></h4>
+                                        <ul>
+                                            <li><strong>Lunes:</strong> 8:00 AM – 8:00 PM</li>
+                                            <li><strong>Martes:</strong> 8:00 AM – 8:00 PM</li>
+                                            <li><strong>Miércoles:</strong> 8:00 AM – 8:00 PM</li>
+                                            <li><strong>Jueves:</strong> 8:00 AM – 8:00 PM</li>
+                                            <li><strong>Viernes:</strong> 8:00 AM – 8:00 PM</li>
+                                            <li><strong>Sábado:</strong> 8:00 AM – 12:00 PM</li>
+                                            <li><strong>Domingo:</strong> Cerrado</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <hr>
+                <div id="ubi">
+                    <h2 style="font-size:28px; font-weight:bold; margin-bottom:10px;">Ubicación📍</h2>
+                    <p style="font-size:18px; line-height:1.6;">
+                        📍 Col. Kilómetro Dos, Baracoa, Puerto Cortés, Cortés, Calle Continua del Intituto Gubernamental Francisco Morazan.<br>
+                        <a href="https://www.google.com/maps/place/Supermercado+y+Comercial+Bienvenido/@15.7648125,-87.8359375,17z/data=!3m1!4b1!4m6!3m5!1s0x8f6635498b939bfd:0x251d5cf1b0c229f!8m2!3d15.7648125!4d-87.8359375!16s%2Fg%2F11h0jk66s9?entry=ttu&g_ep=EgoyMDI1MTExMS4wIKXMDSoASAFQAw%3D%3D"
+                            target="_blank" style="color:#00cc66; font-weight:bold; text-decoration:none;">
+                            Ver en Google Maps
+                        </a>
+                    </p>
+                </div>
+</div>
+</div>
+</div>
+</article>
+</section>
+</main>
+<div class="clearfix"></div>
+<footer>
+    <div class="mt-3 pt-3 pb-3 " style="background-color: #0dad1f;">
+
+        <p class="text-center">
+            FERRETERIA BIENVENIDO
+        </p>
+    </div>
+</footer>
+</div>
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
